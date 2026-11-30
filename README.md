@@ -29,5 +29,5 @@
 </table>
 
 <div align="center">
-<a href="https://alantriesagain.com">alantriesagain.com</a> · <a href="https://x.com/alantriesagain">x.com/alantriesagain</a> · <a href="https://threads.com/@alantriesagain">threads.com/@alantriesagain</a>
+<a href="https://alantriesagain.com">alantriesagain.com</a> · <a href="https://instagram.com/alantriesagain">instagram.com/alantriesagain</a> · <a href="https://threads.com/@alantriesagain">threads.com/@alantriesagain</a>
 </div>
