@@ -14,7 +14,7 @@
 <td width="50%" align="center" valign="top"><img src="./cards/building-lightos.svg" alt="LightOS: A phone OS you can customize end to end. Built on Chromium like ChromeOS, flexible, fast, and it runs on old phones." width="100%"></td>
 </tr>
 <tr>
-<td width="50%" align="center" valign="top"><img src="./cards/building-light-code.svg" alt="Light Code: An agent orchestrator for the terminal: a lead agent, subagents in sandboxes, every edit in view." width="100%"></td>
+<td width="50%" align="center" valign="top"><a href="https://github.com/alantriesagain/lightcode"><img src="./cards/building-light-code.svg" alt="Light Code: An agent orchestrator for the terminal: a lead agent, subagents in sandboxes, every edit in view." width="100%"></a></td>
 <td width="50%"></td>
 </tr>
 </table>
