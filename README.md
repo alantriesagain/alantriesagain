@@ -6,15 +6,11 @@
 
 <p>
 <a href="https://github.com/alantriesagain/lightstart"><img src="./cards/building-light.svg" alt="Light: One engine for the web, the terminal and native apps." width="49%"></a>
-<a href="https://github.com/android2linux/android2linux"><img src="./cards/building-android2linux.svg" alt="android2linux: Turn an Android phone into a Linux pocket computer you control." width="49%"></a>
+<a href="https://github.com/trycarlos/carlos"><img src="./cards/building-carlos.svg" alt="Carlos: A web-first mobile OS built on Linux, where websites and PWAs feel like native apps: it is like ChromeOS for phones." width="49%"></a>
 </p>
 
 <p>
 <a href="https://github.com/alantriesagain/awesome-local-first"><img src="./cards/building-awesome-local-first.svg" alt="awesome-local-first: A collection of local-first projects." width="49%"></a>
-<img src="./cards/building-lightos.svg" alt="LightOS: A phone OS you can customize end to end. Built on Chromium like ChromeOS, flexible, fast, and it runs on old phones." width="49%">
-</p>
-
-<p>
 <a href="https://github.com/alantriesagain/lightcode"><img src="./cards/building-light-code.svg" alt="Light Code: An agent orchestrator for the terminal: a lead agent, subagents in sandboxes, every edit in view." width="49%"></a>
 </p>
 
