@@ -6,9 +6,7 @@ Hi, I'm Alan, a software engineer based in Rio de Janeiro with 20+ years buildin
 
 I've gone from chatbots (my first project, at 12, was bots for the old IRC servers) to mobile operating systems. Right now I'm building carlOS, a Linux OS that gives old Android phones a second life, plus Light (one engine for the web, the terminal and native apps) and lightcode, the agent orchestrator I use every day.
 
-I work as a forward deployed engineer through Bootstrapp: I embed with companies, learn how their work really runs, and build AI and automation into it.
-
-I also run an MCP community on Discord with 15K+ members and write about building with AI for 150K+ followers across Instagram, Threads and LinkedIn.
+Have an interesting project to work on? Message me, I'd love to hear about it.
 
 ## Building
 
