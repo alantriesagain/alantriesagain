@@ -4,7 +4,7 @@
 
 Hi, I'm Alan, a software engineer based in Rio de Janeiro with 20+ years building software.
 
-I've gone from chatbots (my first project, at 12, was bots for the old IRC servers) to mobile operating systems. Right now I'm building carlOS, a Linux OS that gives old Android phones a second life, plus Light (one engine for the web, the terminal and native apps) and lightcode, the agent orchestrator I use every day.
+I've gone from chatbots (my first project, at 12, was bots for the old IRC servers) to mobile operating systems. Right now I'm building carlOS, a Linux OS that gives old Android phones a second life, plus Light (a React replacement that runs everywhere: web, native and TUI) and lightcode, the agent orchestrator I use every day.
 
 Have an interesting project to work on? Message me, I'd love to hear about it.
 
@@ -16,7 +16,7 @@ Have an interesting project to work on? Message me, I'd love to hear about it.
 </p>
 
 <p>
-<a href="https://github.com/alantriesagain/lightstart"><img src="./cards/building-light.svg" alt="Light: One engine for the web, the terminal and native apps." width="49%"></a>
+<a href="https://github.com/alantriesagain/lightstart"><img src="./cards/building-light.svg" alt="Light: A React replacement that runs everywhere: web, native and TUI." width="49%"></a>
 <a href="https://github.com/alantriesagain/lightcode"><img src="./cards/building-lightcode.svg" alt="lightcode: An agent orchestrator for the terminal: a lead agent, subagents in sandboxes, every edit in view." width="49%"></a>
 </p>
 
